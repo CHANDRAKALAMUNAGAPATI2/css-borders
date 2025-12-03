@@ -1,0 +1,56 @@
+
+#item1,#item2,#item3,#item3,#item4,#item5,#item6,#item7{
+    background-color: rgba(128, 128, 128, 0.47);
+    height:100px;
+    width:400px;
+    margin:30px auto;   
+}
+
+#item1{
+    border:10px ridge rgb(138, 7, 88);
+}
+#item2{
+        border-top:10px ridge rgb(138, 7, 88);
+}
+#item3{
+    border-bottom:10px ridge rgb(138, 7, 88);
+}
+#item4{
+    border-left:10px ridge rgb(138, 7, 88);
+}
+#item5{
+    border-right:10px ridge rgb(138, 7, 88);
+}
+#item6{
+    border-right:10px ridge rgb(138, 7, 88);
+    border-left:10px ridge rgb(138, 7, 88);
+}
+#item7{
+    border-top:10px ridge rgb(138, 7, 88);
+    border-bottom:10px ridge rgb(138, 7, 88);
+
+}
+
+#item8{
+    background-color: rgba(128, 128, 128, 0.163);
+    height:100px;
+    width:400px;
+    margin:30px auto;  
+    border:10px ridge rgb(138, 7, 88);
+    border-radius: 7em 0px;  
+}
+#item9{
+    background-color: rgba(128, 128, 128, 0.163);
+    height:100px;
+    width:400px;
+    margin:10px auto;  
+    border:10px ridge rgb(138, 7, 88);
+    border-radius: 50%; 
+}
+#title{
+    color:rgb(19, 17, 121)
+}
+h1{
+    color:brown;
+    text-align: center;
+}
